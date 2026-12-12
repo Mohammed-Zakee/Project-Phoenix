@@ -1,0 +1,11 @@
+# Build output
+target/
+*.war
+*.class
+
+# Bundled server (install Tomcat separately)
+apache-tomcat-*/
+
+# IDE
+.idea/
+*.iml
